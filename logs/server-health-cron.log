@@ -1,0 +1,733 @@
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+[ OK ] /run/user/1000 used 0% (92M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 9 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=230Mi, Free=262Mi, Available=552Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+[ OK ] /run/user/1000 used 0% (92M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 12 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=238Mi, Free=255Mi, Available=545Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+[ OK ] /run/user/1000 used 0% (92M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 15 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=246Mi, Free=247Mi, Available=537Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+[ OK ] /run/user/1000 used 0% (92M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 18 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=233Mi, Free=260Mi, Available=550Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 21 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=236Mi, Free=257Mi, Available=548Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 24 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=218Mi, Free=274Mi, Available=565Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 27 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=224Mi, Free=269Mi, Available=559Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 30 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=225Mi, Free=268Mi, Available=559Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 33 minutes | CORE 2
+ The CPU Load Average in 1min- 0.02, 5min- 0.02, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=206Mi, Free=286Mi, Available=577Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 36 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.01, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=213Mi, Free=280Mi, Available=570Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 39 minutes | CORE 2
+ The CPU Load Average in 1min- 0.01, 5min- 0.03, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=214Mi, Free=279Mi, Available=569Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 42 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.02, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=215Mi, Free=278Mi, Available=568Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 45 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.02, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=218Mi, Free=275Mi, Available=565Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 48 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.01, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=219Mi, Free=274Mi, Available=565Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 51 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=220Mi, Free=273Mi, Available=563Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 54 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=220Mi, Free=272Mi, Available=563Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 3 hours, 57 minutes | CORE 2
+ The CPU Load Average in 1min- 0.13, 5min- 0.03, 15min- 0.01
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=223Mi, Free=269Mi, Available=560Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 hours | CORE 2
+ The CPU Load Average in 1min- 0.03, 5min- 0.03, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=226Mi, Free=267Mi, Available=558Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 hours, 3 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.01, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=210Mi, Free=282Mi, Available=573Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 hours, 6 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=216Mi, Free=276Mi, Available=567Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 hours, 9 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=219Mi, Free=274Mi, Available=564Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 hours, 12 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=220Mi, Free=273Mi, Available=563Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 hours, 15 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=227Mi, Free=265Mi, Available=556Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 hours, 18 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=208Mi, Free=284Mi, Available=575Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+[ OK ] /run/user/1000 used 0% (92M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 hours, 21 minutes | CORE 2
+ The CPU Load Average in 1min- 0.05, 5min- 0.02, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=227Mi, Free=265Mi, Available=556Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh
+Server-Health-Monitor-Project create-foleder.sh cronsetup.sh deploy_notes_app.sh error-handling.sh file.sh function.sh list-proceses.sh newsh nodehealthcheck.sh practice-script sample-shellscript-file.sh samplescript.sh server-health-monitor-backup.sh stringcount.sh text1 user.sh while-loop-example.sh Health Check Completed****
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - SErver running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+[ OK ] /run/user/1000 used 0% (92M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 hours, 27 minutes | CORE 2
+ The CPU Load Average in 1min- 0.00, 5min- 0.02, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=220Mi, Free=272Mi, Available=563Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+----------------------------------------
+------- Health Check Completed -------
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - Server running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 hours, 42 minutes | CORE 2
+ The CPU Load Average in 1min- 0.03, 5min- 0.02, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=222Mi, Free=269Mi, Available=561Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+----------------------------------------
+------- Health Check Completed -------
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - Server running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+[ OK ] /run/user/1000 used 0% (92M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 4 minutes | CORE 2
+ The CPU Load Average in 1min- 0.03, 5min- 0.03, 15min- 0.00
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=230Mi, Free=268Mi, Available=553Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+----------------------------------------
+------- Health Check Completed -------
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - Server running fine
+Disk - Usage
+[ OK ] /dev used 0% (4.0M free)
+[ OK ] /dev/shm used 0% (459M free)
+[ OK ] /run used 1% (183M free)
+[ OK ] / used 45% (4.4G free)
+[ OK ] /tmp used 0% (459M free)
+[ OK ] /data/app used 1% (3.7G free)
+[ OK ] /boot/efi used 13% (8.7M free)
+[ OK ] /run/user/1000 used 0% (92M free)
+CPU LOAD AVERAGE
+ The Server ip-172-31-44-226.eu-north-1.compute.internal | up 19 minutes | CORE 2
+ The CPU Load Average in 1min- 0.11, 5min- 0.03, 15min- 0.01
+MEMORY USAGE
+ Total Memory on Server : 916Mi, Used=234Mi, Free=259Mi, Available=549Mi
+ swap not configured
+SERVICE CONNECTIVITY
+ nginx is stopped - enabled:disabled
+ Service NOT FOUND
+ crond is running - enabled
+ docker is running - enabled
+Network Connectivity
+Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ NEWTWORK OK - DNS working
+----------------------------------------
+------- Health Check Completed -------
+ Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - Server running fine

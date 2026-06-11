@@ -1,0 +1,6 @@
+
+#This is health monitor job - runs every 15 min
+SHELL=/bin/bash
+PATH=/sbin:/bin:/usr/sbin:/usr/bin
+
+*/15 * * * * root /opt/scripts/server-health-monitor.sh  >> /var/log/server-health-cron.log

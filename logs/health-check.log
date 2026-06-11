@@ -1,0 +1,25 @@
+ [2026-06-10 06:52:07] INFO : --------- Health-Check Started on ip-172-31-44-226.eu-north-1.compute.internal ---------
+ [2026-06-10 06:52:07] INFO : ------- CHECK DEISK USAGE ----------------------
+ [2026-06-10 06:52:07] OK :  : devtmpfs- Mounted on /dev used 0% (available 4.0M free space)
+ [2026-06-10 06:52:07] OK :  : tmpfs- Mounted on /dev/shm used 0% (available 459M free space)
+ [2026-06-10 06:52:07] OK :  : tmpfs- Mounted on /run used 1% (available 183M free space)
+ [2026-06-10 06:52:07] OK :  : /dev/nvme0n1p1- Mounted on / used 45% (available 4.4G free space)
+ [2026-06-10 06:52:07] OK :  : tmpfs- Mounted on /tmp used 0% (available 459M free space)
+ [2026-06-10 06:52:07] OK :  : /dev/mapper/vg_data-lv_app- Mounted on /data/app used 1% (available 3.7G free space)
+ [2026-06-10 06:52:07] OK :  : /dev/nvme0n1p128- Mounted on /boot/efi used 13% (available 8.7M free space)
+ [2026-06-10 06:52:07] OK :  : tmpfs- Mounted on /run/user/1000 used 0% (available 92M free space)
+ [2026-06-10 06:52:07] INFO : ----------- CPU LOAD AVERAGE --------------------------
+ [2026-06-10 06:52:07] INFO :  The Server ip-172-31-44-226.eu-north-1.compute.internal is up from up 19 minutes | CORE 2
+ [2026-06-10 06:52:07] INFO :  The CPU Load Average in 1min- 0.00, 5min- 0.00, 15min- 0.00
+ [2026-06-10 06:52:07] INFO : ------------ MEMORY USAGE ----------------------
+ [2026-06-10 06:52:07] INFO :  Total Memory on Server : 916Mi, Used=235Mi, Free=262Mi, Available=548Mi
+ [2026-06-10 06:52:07] INFO :  SWAP Not Configured on Server
+ [2026-06-10 06:52:07] INFO : -------------- SERVICE CONNECTIVITY ------------------
+ [2026-06-10 06:52:07] WARN :  nginx DOWN -( enabled:disabled)
+ [2026-06-10 06:52:08] INFO :  httpd is not installed : Please install
+ [2026-06-10 06:52:08]  [ OK ] : crond is running - enabled
+ [2026-06-10 06:52:08]  [ OK ] : docker is running - enabled
+ [2026-06-10 06:52:08] INFO : -------- NETWORK CONNECTIVITY -----
+ [2026-06-10 06:52:08] [ OK ] : Connected to Internet(8.8.8.8) - NEWTWORK REACHABLE
+ [2026-06-10 06:52:08] [ OK ] : NEWTWORK OK - DNS Resolution (8.8.8.8 -> resolved to google.com)
+ [2026-06-10 06:52:08]  OK  :  Health Check - Disk Usage, CPU Load, Memory, Network Connectivity All are Passed - Server running fine
